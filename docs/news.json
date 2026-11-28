@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-28T12:57:41+00:00",
+ "generated_at": "2026-11-28T17:48:50+00:00",
  "date": "2026-11-28",
- "new_today": 4,
+ "new_today": 5,
  "first_run": false,
  "lookback_hours": 48,
  "funnel": {
-  "collected": 2875,
+  "collected": 2873,
   "undated": 0,
-  "too_old": 2625,
-  "excluded": 4,
+  "too_old": 2623,
+  "excluded": 5,
   "duplicate": 0,
-  "articles_in_window": 246,
-  "stories": 175,
-  "off_topic": 131,
-  "low_score": 33,
+  "articles_in_window": 245,
+  "stories": 180,
+  "off_topic": 139,
+  "low_score": 30,
   "shown": 11
  },
  "llm": {
@@ -23,7 +23,7 @@
   {
    "name": "feeds",
    "ok": true,
-   "fetched": 2784,
+   "fetched": 2781,
    "in_stories": 3,
    "detail": "19/23 feeds read; failed: ArcticStartup (FetchError: HTTP 403 for https://arcticstartup.com/feed/); VentureBeat AI (FetchError: HTTP 429 for https://venturebeat.com/category/ai/feed/); Tech.eu (FetchError: HTTP 403 for https://tech.eu/feed/); Euractiv Tech (FetchError: HTTP 403 for https://www.euractiv.com/sections/tech/feed/)",
    "error": ""
@@ -31,9 +31,9 @@
   {
    "name": "hackernews",
    "ok": true,
-   "fetched": 91,
+   "fetched": 92,
    "in_stories": 10,
-   "detail": "91 stories with 40+ points",
+   "detail": "92 stories with 40+ points",
    "error": ""
   },
   {
@@ -56,6 +56,54 @@
  ],
  "stories": [
   {
+   "id": "e0fc27f73e",
+   "headline": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "first_published": "2026-11-28T11:57:04+00:00",
+   "topic": "AI models & labs",
+   "topics": [
+    "AI models & labs"
+   ],
+   "score": 46.7,
+   "signals": {
+    "coverage": 0.0,
+    "engagement": 0.687,
+    "velocity": 0.678,
+    "freshness": 0.879,
+    "age_hours": 5.9
+   },
+   "reasons": [
+    "HN 145 points, 49 comments",
+    "first seen 6h ago",
+    "topic: AI models & labs"
+   ],
+   "first_seen": "2026-11-28",
+   "status": "new",
+   "outlet_count": 0,
+   "outlets": [],
+   "engagement": 243,
+   "regions": [],
+   "brief": {},
+   "llm_status": "",
+   "articles": [
+    {
+     "source": "hackernews",
+     "outlet": "Hacker News",
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "published": "2026-11-28T11:57:04+00:00",
+     "summary": "",
+     "region": "Social",
+     "lang": "en",
+     "weight": 1.0,
+     "points": 145,
+     "comments": 49,
+     "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+     "id": "hackernews:50676752"
+    }
+   ]
+  },
+  {
    "id": "7cfd18c493",
    "headline": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
@@ -65,24 +113,24 @@
     "AI models & labs",
     "Tech & startups"
    ],
-   "score": 43.9,
+   "score": 40.9,
    "signals": {
     "coverage": 0.0,
-    "engagement": 0.856,
-    "velocity": 0.728,
-    "freshness": 0.709,
-    "age_hours": 17.3
+    "engagement": 0.87,
+    "velocity": 0.705,
+    "freshness": 0.656,
+    "age_hours": 22.1
    },
    "reasons": [
-    "HN 410 points, 268 comments",
-    "first seen 17h ago",
+    "HN 433 points, 315 comments",
+    "first seen 22h ago",
     "topic: AI models & labs"
    ],
    "first_seen": "2026-11-23",
    "status": "steady",
    "outlet_count": 0,
    "outlets": [],
-   "engagement": 946,
+   "engagement": 1063,
    "regions": [],
    "brief": {},
    "llm_status": "",
@@ -97,58 +145,10 @@
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 410,
-     "comments": 268,
+     "points": 433,
+     "comments": 315,
      "discussion_url": "https://news.ycombinator.com/item?id=50670855",
      "id": "hackernews:50670855"
-    }
-   ]
-  },
-  {
-   "id": "f6ba12dcc9",
-   "headline": "Woman evicted after landlord's AI assistant told her she could delay rent",
-   "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-   "first_published": "2026-11-28T01:32:56+00:00",
-   "topic": "AI agents & products",
-   "topics": [
-    "AI agents & products"
-   ],
-   "score": 42.6,
-   "signals": {
-    "coverage": 0.0,
-    "engagement": 0.768,
-    "velocity": 0.676,
-    "freshness": 0.787,
-    "age_hours": 11.4
-   },
-   "reasons": [
-    "HN 191 points, 138 comments",
-    "first seen 11h ago",
-    "topic: AI agents & products"
-   ],
-   "first_seen": "2026-11-28",
-   "status": "new",
-   "outlet_count": 0,
-   "outlets": [],
-   "engagement": 467,
-   "regions": [],
-   "brief": {},
-   "llm_status": "",
-   "articles": [
-    {
-     "source": "hackernews",
-     "outlet": "Hacker News",
-     "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-     "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-     "published": "2026-11-28T01:32:56+00:00",
-     "summary": "",
-     "region": "Social",
-     "lang": "en",
-     "weight": 1.0,
-     "points": 191,
-     "comments": 138,
-     "discussion_url": "https://news.ycombinator.com/item?id=50673521",
-     "id": "hackernews:50673521"
     }
    ]
   },
@@ -161,18 +161,18 @@
    "topics": [
     "Finland & Nordic tech"
    ],
-   "score": 42.4,
+   "score": 40.0,
    "signals": {
     "coverage": 0.477,
     "engagement": 0.796,
-    "velocity": 0.54,
-    "freshness": 0.581,
-    "age_hours": 31.1
+    "velocity": 0.516,
+    "freshness": 0.55,
+    "age_hours": 35.9
    },
    "reasons": [
     "2 outlets: Yle News, Wired",
-    "HN 355 points, 114 comments",
-    "first seen 31h ago",
+    "HN 358 points, 114 comments",
+    "first seen 36h ago",
     "topic: Finland & Nordic tech"
    ],
    "first_seen": "2026-11-20",
@@ -182,7 +182,7 @@
     "Wired",
     "Yle News"
    ],
-   "engagement": 583,
+   "engagement": 586,
    "regions": [
     "Finland",
     "International"
@@ -200,7 +200,7 @@
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 355,
+     "points": 358,
      "comments": 114,
      "discussion_url": "https://news.ycombinator.com/item?id=50663261",
      "id": "hackernews:50663261"
@@ -298,6 +298,54 @@
    ]
   },
   {
+   "id": "f6ba12dcc9",
+   "headline": "Woman evicted after landlord's AI assistant told her she could delay rent",
+   "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+   "first_published": "2026-11-28T01:32:56+00:00",
+   "topic": "AI agents & products",
+   "topics": [
+    "AI agents & products"
+   ],
+   "score": 39.2,
+   "signals": {
+    "coverage": 0.0,
+    "engagement": 0.786,
+    "velocity": 0.639,
+    "freshness": 0.721,
+    "age_hours": 16.3
+   },
+   "reasons": [
+    "HN 208 points, 166 comments",
+    "first seen 16h ago",
+    "topic: AI agents & products"
+   ],
+   "first_seen": "2026-11-28",
+   "status": "new",
+   "outlet_count": 0,
+   "outlets": [],
+   "engagement": 540,
+   "regions": [],
+   "brief": {},
+   "llm_status": "",
+   "articles": [
+    {
+     "source": "hackernews",
+     "outlet": "Hacker News",
+     "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+     "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+     "published": "2026-11-28T01:32:56+00:00",
+     "summary": "",
+     "region": "Social",
+     "lang": "en",
+     "weight": 1.0,
+     "points": 208,
+     "comments": 166,
+     "discussion_url": "https://news.ycombinator.com/item?id=50673521",
+     "id": "hackernews:50673521"
+    }
+   ]
+  },
+  {
    "id": "408c688068",
    "headline": "Claude sabotaging ML research tasks?",
    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
@@ -306,24 +354,24 @@
    "topics": [
     "AI models & labs"
    ],
-   "score": 38.2,
+   "score": 37.8,
    "signals": {
     "coverage": 0.0,
-    "engagement": 0.946,
-    "velocity": 0.747,
-    "freshness": 0.575,
-    "age_hours": 32.0
+    "engagement": 0.998,
+    "velocity": 0.795,
+    "freshness": 0.545,
+    "age_hours": 36.9
    },
    "reasons": [
-    "HN 927 points, 512 comments",
-    "first seen 32h ago",
+    "HN 1.5k points, 717 comments",
+    "first seen 37h ago",
     "topic: AI models & labs"
    ],
    "first_seen": "2026-11-27",
    "status": "steady",
    "outlet_count": 0,
    "outlets": [],
-   "engagement": 1951,
+   "engagement": 2949,
    "regions": [],
    "brief": {},
    "llm_status": "",
@@ -338,8 +386,8 @@
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 203,
-     "comments": 193,
+     "points": 207,
+     "comments": 199,
      "discussion_url": "https://news.ycombinator.com/item?id=50662933",
      "id": "hackernews:50662933"
     },
@@ -353,10 +401,25 @@
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 724,
-     "comments": 319,
+     "points": 759,
+     "comments": 333,
      "discussion_url": "https://news.ycombinator.com/item?id=50664325",
      "id": "hackernews:50664325"
+    },
+    {
+     "source": "hackernews",
+     "outlet": "Hacker News",
+     "title": "Claude Code sabotage: preliminary benchmarking",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "published": "2026-11-28T10:37:40+00:00",
+     "summary": "",
+     "region": "Social",
+     "lang": "en",
+     "weight": 1.0,
+     "points": 549,
+     "comments": 185,
+     "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+     "id": "hackernews:50676390"
     }
    ]
   },
@@ -364,23 +427,23 @@
    "id": "a2a8e47ca2",
    "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-   "first_published": "2026-11-27T19:44:38+00:00",
+   "first_published": "2026-11-27T23:28:50+00:00",
    "topic": "AI models & labs",
    "topics": [
     "AI models & labs",
     "Tech & startups"
    ],
-   "score": 37.1,
+   "score": 37.6,
    "signals": {
-    "coverage": 0.653,
+    "coverage": 0.674,
     "engagement": 0.0,
     "velocity": 0.0,
-    "freshness": 0.709,
-    "age_hours": 17.2
+    "freshness": 0.696,
+    "age_hours": 18.3
    },
    "reasons": [
-    "4 outlets: The Guardian Tech, BBC Technology, Engadget, Helsinki Times",
-    "first seen 17h ago",
+    "4 outlets: The Guardian Tech, BBC Technology, TechCrunch, Helsinki Times",
+    "first seen 18h ago",
     "topic: AI models & labs"
    ],
    "first_seen": "2026-11-28",
@@ -388,8 +451,8 @@
    "outlet_count": 4,
    "outlets": [
     "BBC Technology",
-    "Engadget",
     "Helsinki Times",
+    "TechCrunch",
     "The Guardian Tech"
    ],
    "engagement": 0,
@@ -400,21 +463,6 @@
    "brief": {},
    "llm_status": "",
    "articles": [
-    {
-     "source": "feed",
-     "outlet": "Engadget",
-     "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-     "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-     "published": "2026-11-27T19:44:38+00:00",
-     "summary": "The suit suggests that the iPhone maker is trying to \"compete unfairly by any means available.\"",
-     "region": "International",
-     "lang": "en",
-     "weight": 0.7,
-     "points": 0,
-     "comments": 0,
-     "discussion_url": "",
-     "id": "feed:Engadget:4def842d2af0"
-    },
     {
      "source": "feed",
      "outlet": "The Guardian Tech",
@@ -459,6 +507,36 @@
      "comments": 0,
      "discussion_url": "",
      "id": "feed:BBC Technology:4af2d6cea277"
+    },
+    {
+     "source": "feed",
+     "outlet": "TechCrunch",
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "published": "2026-11-28T17:46:47+00:00",
+     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+     "region": "International",
+     "lang": "en",
+     "weight": 0.9,
+     "points": 0,
+     "comments": 0,
+     "discussion_url": "",
+     "id": "feed:TechCrunch:fc4c258fa635"
+    },
+    {
+     "source": "feed",
+     "outlet": "TechCrunch AI",
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "published": "2026-11-28T17:46:47+00:00",
+     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+     "region": "International",
+     "lang": "en",
+     "weight": 0.9,
+     "points": 0,
+     "comments": 0,
+     "discussion_url": "",
+     "id": "feed:TechCrunch AI:fc4c258fa635"
     }
    ]
   },
@@ -471,24 +549,24 @@
    "topics": [
     "AI agents & products"
    ],
-   "score": 30.9,
+   "score": 32.1,
    "signals": {
     "coverage": 0.0,
-    "engagement": 0.626,
-    "velocity": 0.417,
-    "freshness": 0.717,
-    "age_hours": 16.6
+    "engagement": 0.711,
+    "velocity": 0.487,
+    "freshness": 0.663,
+    "age_hours": 21.4
    },
    "reasons": [
-    "HN 81 points, 34 comments",
-    "first seen 17h ago",
+    "HN 137 points, 79 comments",
+    "first seen 21h ago",
     "topic: AI agents & products"
    ],
    "first_seen": "2026-11-28",
    "status": "new",
    "outlet_count": 0,
    "outlets": [],
-   "engagement": 149,
+   "engagement": 295,
    "regions": [],
    "brief": {},
    "llm_status": "",
@@ -503,58 +581,25 @@
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 81,
-     "comments": 34,
+     "points": 86,
+     "comments": 36,
      "discussion_url": "https://news.ycombinator.com/item?id=50671275",
      "id": "hackernews:50671275"
-    }
-   ]
-  },
-  {
-   "id": "7e323dabae",
-   "headline": "GPT 6.2 Astra solves a historical mystery",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "first_published": "2026-11-27T15:03:17+00:00",
-   "topic": "AI models & labs",
-   "topics": [
-    "AI models & labs"
-   ],
-   "score": 30.1,
-   "signals": {
-    "coverage": 0.0,
-    "engagement": 0.641,
-    "velocity": 0.392,
-    "freshness": 0.658,
-    "age_hours": 21.9
-   },
-   "reasons": [
-    "HN 167 points, 1 comments",
-    "first seen 22h ago",
-    "topic: AI models & labs"
-   ],
-   "first_seen": "2026-11-17",
-   "status": "steady",
-   "outlet_count": 0,
-   "outlets": [],
-   "engagement": 169,
-   "regions": [],
-   "brief": {},
-   "llm_status": "",
-   "articles": [
+    },
     {
      "source": "hackernews",
      "outlet": "Hacker News",
-     "title": "GPT 6.2 Astra solves a historical mystery",
-     "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-     "published": "2026-11-27T15:03:17+00:00",
+     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+     "url": "https://github.com/RiccardoSottini/AffrescoUI",
+     "published": "2026-11-28T14:09:39+00:00",
      "summary": "",
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 167,
-     "comments": 1,
-     "discussion_url": "https://news.ycombinator.com/item?id=50667744",
-     "id": "hackernews:50667744"
+     "points": 51,
+     "comments": 43,
+     "discussion_url": "https://news.ycombinator.com/item?id=50677861",
+     "id": "hackernews:50677861"
     }
    ]
   },
@@ -567,17 +612,17 @@
    "topics": [
     "AI policy & safety"
    ],
-   "score": 29.9,
+   "score": 28.0,
    "signals": {
     "coverage": 0.0,
     "engagement": 0.783,
-    "velocity": 0.536,
-    "freshness": 0.598,
-    "age_hours": 28.8
+    "velocity": 0.509,
+    "freshness": 0.564,
+    "age_hours": 33.6
    },
    "reasons": [
     "HN 171 points, 178 comments",
-    "first seen 29h ago",
+    "first seen 34h ago",
     "topic: AI policy & safety"
    ],
    "first_seen": "2026-11-27",
@@ -607,34 +652,81 @@
    ]
   },
   {
+   "id": "7e323dabae",
+   "headline": "GPT 6.2 Astra solves a historical mystery",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "first_published": "2026-11-27T15:03:17+00:00",
+   "topic": "AI models & labs",
+   "topics": [
+    "AI models & labs"
+   ],
+   "score": 27.7,
+   "signals": {
+    "coverage": 0.0,
+    "engagement": 0.641,
+    "velocity": 0.36,
+    "freshness": 0.614,
+    "age_hours": 26.8
+   },
+   "reasons": [
+    "HN 167 points, 1 comments",
+    "first seen 27h ago",
+    "topic: AI models & labs"
+   ],
+   "first_seen": "2026-11-17",
+   "status": "steady",
+   "outlet_count": 0,
+   "outlets": [],
+   "engagement": 169,
+   "regions": [],
+   "brief": {},
+   "llm_status": "",
+   "articles": [
+    {
+     "source": "hackernews",
+     "outlet": "Hacker News",
+     "title": "GPT 6.2 Astra solves a historical mystery",
+     "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+     "published": "2026-11-27T15:03:17+00:00",
+     "summary": "",
+     "region": "Social",
+     "lang": "en",
+     "weight": 1.0,
+     "points": 167,
+     "comments": 1,
+     "discussion_url": "https://news.ycombinator.com/item?id=50667744",
+     "id": "hackernews:50667744"
+    }
+   ]
+  },
+  {
    "id": "0c5a6a8108",
-   "headline": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "first_published": "2026-11-26T18:09:18+00:00",
+   "headline": "Is Alice Huang a spy or not?",
+   "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+   "first_published": "2026-11-26T20:00:00+00:00",
    "topic": "AI business & chips",
    "topics": [
     "AI business & chips"
    ],
-   "score": 29.7,
+   "score": 26.8,
    "signals": {
-    "coverage": 0.57,
+    "coverage": 0.469,
     "engagement": 0.6,
-    "velocity": 0.243,
-    "freshness": 0.515,
-    "age_hours": 42.8
+    "velocity": 0.234,
+    "freshness": 0.503,
+    "age_hours": 45.8
    },
    "reasons": [
-    "3 outlets: TechCrunch, BBC Technology, Engadget",
+    "2 outlets: TechCrunch, BBC Technology",
     "HN 43 points, 39 comments",
-    "first seen 43h ago",
+    "first seen 46h ago",
     "topic: AI business & chips"
    ],
    "first_seen": "2026-11-19",
    "status": "steady",
-   "outlet_count": 3,
+   "outlet_count": 2,
    "outlets": [
     "BBC Technology",
-    "Engadget",
     "TechCrunch"
    ],
    "engagement": 121,
@@ -644,21 +736,6 @@
    "brief": {},
    "llm_status": "",
    "articles": [
-    {
-     "source": "feed",
-     "outlet": "Engadget",
-     "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-     "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-     "published": "2026-11-26T18:09:18+00:00",
-     "summary": "In the same week that NVIDIA reinstated Jensen Huang as its CEO, the company has reportedly also blocked shipments to Southeast Asia.",
-     "region": "International",
-     "lang": "en",
-     "weight": 0.7,
-     "points": 0,
-     "comments": 0,
-     "discussion_url": "",
-     "id": "feed:Engadget:8c1fc49ea098"
-    },
     {
      "source": "feed",
      "outlet": "TechCrunch",
@@ -673,36 +750,6 @@
      "comments": 0,
      "discussion_url": "",
      "id": "feed:TechCrunch:a347d516383f"
-    },
-    {
-     "source": "feed",
-     "outlet": "TechCrunch",
-     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-     "published": "2026-11-26T20:03:54+00:00",
-     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-     "region": "International",
-     "lang": "en",
-     "weight": 0.9,
-     "points": 0,
-     "comments": 0,
-     "discussion_url": "",
-     "id": "feed:TechCrunch:ea747614e56e"
-    },
-    {
-     "source": "feed",
-     "outlet": "TechCrunch AI",
-     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-     "published": "2026-11-26T20:03:54+00:00",
-     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-     "region": "International",
-     "lang": "en",
-     "weight": 0.9,
-     "points": 0,
-     "comments": 0,
-     "discussion_url": "",
-     "id": "feed:TechCrunch AI:ea747614e56e"
     },
     {
      "source": "hackernews",
@@ -733,69 +780,6 @@
      "comments": 0,
      "discussion_url": "",
      "id": "feed:BBC Technology:55ca6f3c080c"
-    },
-    {
-     "source": "feed",
-     "outlet": "Engadget",
-     "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
-     "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
-     "published": "2026-11-27T19:45:23+00:00",
-     "summary": "Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology.",
-     "region": "International",
-     "lang": "en",
-     "weight": 0.7,
-     "points": 0,
-     "comments": 0,
-     "discussion_url": "",
-     "id": "feed:Engadget:900294a73320"
-    }
-   ]
-  },
-  {
-   "id": "22c200d76e",
-   "headline": "AMD-specific fork of llama.cpp",
-   "url": "https://devnull.land/amd-specific-llama-cpp",
-   "first_published": "2026-11-26T17:11:29+00:00",
-   "topic": "AI models & labs",
-   "topics": [
-    "AI models & labs"
-   ],
-   "score": 28.8,
-   "signals": {
-    "coverage": 0.0,
-    "engagement": 0.811,
-    "velocity": 0.503,
-    "freshness": 0.511,
-    "age_hours": 43.8
-   },
-   "reasons": [
-    "HN 444 points, 109 comments",
-    "first seen 44h ago",
-    "topic: AI models & labs"
-   ],
-   "first_seen": "2026-11-26",
-   "status": "steady",
-   "outlet_count": 0,
-   "outlets": [],
-   "engagement": 662,
-   "regions": [],
-   "brief": {},
-   "llm_status": "",
-   "articles": [
-    {
-     "source": "hackernews",
-     "outlet": "Hacker News",
-     "title": "AMD-specific fork of llama.cpp",
-     "url": "https://devnull.land/amd-specific-llama-cpp",
-     "published": "2026-11-26T17:11:29+00:00",
-     "summary": "",
-     "region": "Social",
-     "lang": "en",
-     "weight": 1.0,
-     "points": 444,
-     "comments": 109,
-     "discussion_url": "https://news.ycombinator.com/item?id=50657265",
-     "id": "hackernews:50657265"
     }
    ]
   },
@@ -808,24 +792,24 @@
    "topics": [
     "Tech & startups"
    ],
-   "score": 27.6,
+   "score": 25.5,
    "signals": {
     "coverage": 0.0,
-    "engagement": 0.835,
-    "velocity": 0.737,
-    "freshness": 0.752,
-    "age_hours": 13.9
+    "engagement": 0.851,
+    "velocity": 0.706,
+    "freshness": 0.692,
+    "age_hours": 18.7
    },
    "reasons": [
-    "HN 463 points, 169 comments",
-    "first seen 14h ago",
+    "HN 536 points, 185 comments",
+    "first seen 19h ago",
     "topic: Tech & startups"
    ],
    "first_seen": "2026-11-28",
    "status": "new",
    "outlet_count": 0,
    "outlets": [],
-   "engagement": 801,
+   "engagement": 906,
    "regions": [],
    "brief": {},
    "llm_status": "",
@@ -840,8 +824,8 @@
      "region": "Social",
      "lang": "en",
      "weight": 1.0,
-     "points": 463,
-     "comments": 169,
+     "points": 536,
+     "comments": 185,
      "discussion_url": "https://news.ycombinator.com/item?id=50672565",
      "id": "hackernews:50672565"
     }

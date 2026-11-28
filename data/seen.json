@@ -442,31 +442,28 @@
 "2026-11-28": 3
 },
 "first_seen": "2026-11-19",
-"headline": "Nvidia hits pause on chip shipments to Southeast Asia",
+"headline": "Is Alice Huang a spy or not?",
 "last_seen": "2026-11-28",
 "terms": [
-"nvidia",
-"asia",
-"chip",
-"shipment",
-"southeast",
 "huang",
-"ai",
-"hit",
-"pause",
+"nvidia",
+"spy",
 "alice",
-"halt",
-"bet",
+"sarah",
+"jensen",
+"bring",
+"guo",
+"writ",
+"back",
+"right",
 "happen",
-"spy"
+"bet",
+"ai"
 ],
 "urls": [
 "https://bbc.co.uk/news/articles/cqevr4lnd1nxo",
 "https://economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
-"https://engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia",
-"https://engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang",
-"https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not",
-"https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+"https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not"
 ]
 },
 "0c5a6a8108x": {
@@ -1232,16 +1229,16 @@
 "headline": "English rehearsals, Italian cues, Latin tunes — inside Finland's international orchestra",
 "last_seen": "2026-11-28",
 "terms": [
-"inside",
-"finland",
 "rehearsal",
 "tun",
-"latin",
-"international",
 "cue",
-"orchestra",
+"finland",
 "italian",
-"english"
+"orchestra",
+"inside",
+"international",
+"english",
+"latin"
 ],
 "urls": [
 "https://yle.fi/a/74-20259206?origin=rss"
@@ -2288,14 +2285,19 @@
 "claude",
 "fursona",
 "question",
+"sabotag",
+"ml",
 "research",
 "task",
-"sabotag",
-"ml"
+"sabotage",
+"preliminary",
+"benchmark",
+"code"
 ],
 "urls": [
 "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
-"https://twitter.com/RealAstropulse/status/2126119408997466389"
+"https://twitter.com/RealAstropulse/status/2126119408997466389",
+"https://xinyadu.github.io/blog/claude-code-sabotage.html"
 ]
 },
 "40c12cb1ac": {
@@ -2548,6 +2550,28 @@
 "https://helsinkitimes.com/finland/finland-news/domestic/29519-helsinki-christmas-parade-returns-today-with-extended-route-after-last-year-s-crowd-chaos.html"
 ]
 },
+"4a2099859b": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "Riihimäen vankilaan valmistui Suomen ensimmäinen muurien sisään rakennettu musiikkistudio",
+"last_seen": "2026-11-28",
+"terms": [
+"vankilaan",
+"ensimmäinen",
+"rakennettu",
+"riihimäen",
+"musiikkistudio",
+"valmistui",
+"suomen",
+"muurien",
+"sisään"
+],
+"urls": [
+"https://yle.fi/a/74-20258563?origin=rss"
+]
+},
 "4abf71a5b6": {
 "by_day": {
 "2026-11-23": 3,
@@ -2567,27 +2591,22 @@
 "best",
 "2026",
 "found",
-"vacuum",
-"100",
-"ipad",
-"favorite",
-"airpod",
-"apple",
 "i've",
-"gam"
+"vacuum",
+"gam",
+"tv",
+"ipad",
+"100",
+"400",
+"pixel"
 ],
 "urls": [
 "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find",
-"https://engadget.com/2329581/costco-electronics-deep-discounts-black-friday-2026",
 "https://theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
-"https://theguardian.com/thefilter/2025/mar/28/best-cordless-vacuum-cleaners-uk",
 "https://theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-"https://theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-"https://theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-"https://theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-"https://theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-"https://theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-"https://theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
+"https://theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+"https://theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+"https://theverge.com/tech/1042700/change-these-tv-settings",
 "https://wired.com/story/amazon-black-friday-deals-11-28-2026",
 "https://wired.com/story/best-amazon-device-black-friday-deals-11-27-2026",
 "https://wired.com/story/best-black-friday-airpods-deals-11-27-2026",
@@ -2606,7 +2625,7 @@
 "https://wired.com/story/best-google-pixel-black-friday-deals-11-27-2026",
 "https://wired.com/story/best-kindle-ereader-black-friday-deals-11-28-2026",
 "https://wired.com/story/black-friday-apple-deals-11-27-2026",
-"https://wired.com/story/black-friday-best-buy-deals-11-27-2026",
+"https://wired.com/story/black-friday-best-buy-deals-11-28-2026",
 "https://wired.com/story/black-friday-coffee-espresso-deals-11-28-2026",
 "https://wired.com/story/black-friday-deals-essentials-11-27-2026",
 "https://wired.com/story/black-friday-gaming-deals-11-27-2026",
@@ -2616,7 +2635,9 @@
 "https://wired.com/story/black-friday-robot-vacuum-deals-11-28-2026",
 "https://wired.com/story/black-friday-streaming-deals-11-28-2026",
 "https://wired.com/story/currentbody-black-friday-deals-11-27-2026",
-"https://wired.com/story/shark-vacuum-black-friday-deals-11-27-2026"
+"https://wired.com/story/shark-vacuum-black-friday-deals-11-27-2026",
+"https://wired.com/story/unbound-merino-black-friday-sale-2026",
+"https://wired.com/story/yeti-black-friday-sale-11-2026"
 ]
 },
 "4aee19a7ef": {
@@ -2715,14 +2736,14 @@
 "headline": "AI agents now control part of DeepMind's compute for Gemini experiments",
 "last_seen": "2026-11-28",
 "terms": [
-"compute",
-"control",
-"gemini",
 "deepmind",
+"gemini",
 "experiment",
+"agent",
 "part",
 "ai",
-"agent"
+"compute",
+"control"
 ],
 "urls": [
 "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant"
@@ -3450,6 +3471,31 @@
 "https://news.ycombinator.com/item?id=50630809"
 ]
 },
+"6595614701": {
+"by_day": {
+"2026-11-28": 2
+},
+"first_seen": "2026-11-28",
+"headline": "5 Whoop alternatives worth considering for health & fitness tracking",
+"last_seen": "2026-11-28",
+"terms": [
+"health",
+"app",
+"pro",
+"tip",
+"google",
+"worth",
+"track",
+"whoop",
+"consider",
+"alternativ",
+"fitness"
+],
+"urls": [
+"https://engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking",
+"https://wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app"
+]
+},
 "65d29539f6": {
 "by_day": {
 "2026-11-23": 1
@@ -3681,6 +3727,25 @@
 ],
 "urls": [
 "https://yle.fi/a/74-20253386?origin=rss"
+]
+},
+"6a1e7c65fc": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "The most important Gemini security settings you should probably be using",
+"last_seen": "2026-11-28",
+"terms": [
+"gemini",
+"important",
+"setting",
+"security",
+"probably",
+"using"
+],
+"urls": [
+"https://engadget.com/2325814/important-gemini-security-settings-should-be-using"
 ]
 },
 "6a359ae261": {
@@ -4470,17 +4535,17 @@
 "headline": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
 "last_seen": "2026-11-28",
 "terms": [
-"child",
-"generat",
-"sex",
 "grok",
 "imag",
-"spacex",
-"revenge",
-"stat",
-"sue",
+"porn",
 "stop",
-"porn"
+"child",
+"spacex",
+"sue",
+"generat",
+"revenge",
+"sex",
+"stat"
 ],
 "urls": [
 "https://oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
@@ -4515,11 +4580,11 @@
 "last_seen": "2026-11-28",
 "terms": [
 "historical",
-"solv",
+"astra",
+"6.2",
 "mystery",
 "gpt",
-"astra",
-"6.2"
+"solv"
 ],
 "urls": [
 "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
@@ -5183,16 +5248,16 @@
 "headline": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
 "last_seen": "2026-11-28",
 "terms": [
-"never",
-"told",
-"wreak",
-"uk",
-"havoc",
-"restaurant",
-"call",
-"bot",
 "booking",
-"ai"
+"havoc",
+"call",
+"restaurant",
+"told",
+"ai",
+"wreak",
+"never",
+"uk",
+"bot"
 ],
 "urls": [
 "https://theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
@@ -5764,25 +5829,25 @@
 "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
 "last_seen": "2026-11-28",
 "terms": [
-"secret",
-"apple",
 "openai",
+"apple",
 "trade",
+"secret",
 "countersu",
-"steal",
+"countersuit",
+"vendor",
+"pressur",
 "accuse",
+"unlawfully",
 "allegedly",
-"hardware",
+"steal",
 "competition",
-"ai",
-"theft",
-"alleg",
-"counter-su"
+"ai"
 ],
 "urls": [
 "https://bbc.co.uk/news/articles/cm15ekqvlezeo",
-"https://engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets",
 "https://helsinkitimes.com/business/29545-openai-countersues-apple-over-trade-secrets-and-ai-hardware-competition.html",
+"https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
 "https://theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
 ]
 },
@@ -6830,20 +6895,20 @@
 "2026-11-28": 1
 },
 "first_seen": "2026-11-27",
-"headline": "Google will soon share Android developers' addresses publicly",
+"headline": "Google will show solo Android developers' phone numbers and addresses",
 "last_seen": "2026-11-28",
 "terms": [
-"android",
-"addresse",
 "developer",
+"addresse",
+"android",
 "google",
+"solo",
 "phone",
 "show",
-"solo",
 "number",
 "publicly",
-"share",
-"soon"
+"soon",
+"share"
 ],
 "urls": [
 "https://engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly",
@@ -7823,15 +7888,15 @@
 "headline": "European Commission Declares Browser Competition a Digital Markets Act Priority",
 "last_seen": "2026-11-28",
 "terms": [
-"commission",
-"act",
-"market",
+"priority",
 "competition",
-"declar",
+"act",
 "browser",
 "european",
-"priority",
-"digital"
+"digital",
+"commission",
+"market",
+"declar"
 ],
 "urls": [
 "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority"
@@ -7878,6 +7943,29 @@
 "urls": [
 "https://bbc.co.uk/news/articles/c6pqr2g7w059o",
 "https://economist.com/science-and-technology/2026/11/20/ai-may-have-solved-the-most-important-problem-in-mathematics"
+]
+},
+"e0fc27f73e": {
+"by_day": {
+"2026-11-28": 0
+},
+"first_seen": "2026-11-28",
+"headline": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+"last_seen": "2026-11-28",
+"terms": [
+"llm",
+"reach",
+"hidden",
+"hugg",
+"2400",
+"victim",
+"model",
+"gguf",
+"malware",
+"face"
+],
+"urls": [
+"https://malspark.com/blog/malicious-gguf-models-hugging-face"
 ]
 },
 "e11c2a3c73": {
@@ -8063,18 +8151,18 @@
 "headline": "Walmart Promo Codes: 20% Off for November 2026",
 "last_seen": "2026-11-28",
 "terms": [
-"2026",
 "november",
+"2026",
 "promo",
 "cod",
+"noth",
 "friday",
 "27th",
-"noth",
 "buy",
 "finland",
 "walmart",
-"corsair",
 "discount",
+"corsair",
 "code",
 "ray-ban"
 ],
@@ -8161,13 +8249,13 @@
 "last_seen": "2026-11-28",
 "terms": [
 "3x",
+"comparable",
 "achiev",
-"quality",
 "faster",
 "model",
+"quality",
 "google",
-"deepcrossattention",
-"comparable"
+"deepcrossattention"
 ],
 "urls": [
 "https://research.google/blog/supercharging-transformer-residual-connections"
@@ -8495,15 +8583,22 @@
 "headline": "Prospero: Bloat-free, native AI coding harness with ImGui",
 "last_seen": "2026-11-28",
 "terms": [
-"harness",
 "native",
-"prospero",
 "ai",
-"cod",
 "imgui",
-"bloat-free"
+"prospero",
+"bloat-free",
+"cod",
+"harness",
+"app",
+"run",
+"reprogram",
+"stop",
+"clojure",
+"emac"
 ],
 "urls": [
+"https://github.com/RiccardoSottini/AffrescoUI",
 "https://github.com/skeeto/prospero"
 ]
 },
@@ -8792,14 +8887,14 @@
 "headline": "Woman evicted after landlord's AI assistant told her she could delay rent",
 "last_seen": "2026-11-28",
 "terms": [
-"landlord",
 "woman",
 "told",
-"evict",
+"landlord",
+"rent",
+"ai",
 "assistant",
 "delay",
-"rent",
-"ai"
+"evict"
 ],
 "urls": [
 "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
